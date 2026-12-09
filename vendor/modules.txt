@@ -1,7 +1,7 @@
 # github.com/clipperhouse/uax29/v2 v2.7.0
 ## explicit; go 1.18
 github.com/clipperhouse/uax29/v2/graphemes
-# github.com/mattn/go-runewidth v0.0.31
+# github.com/mattn/go-runewidth v0.0.32
 ## explicit; go 1.23
 github.com/mattn/go-runewidth
 # github.com/sourcegraph/annotate v0.0.0-20160123013949-f4cad6c6324d
@@ -22,7 +22,7 @@ github.com/xyproto/files
 # github.com/xyproto/lookslikegoasm v1.0.2
 ## explicit; go 1.23.2
 github.com/xyproto/lookslikegoasm
-# github.com/xyproto/mode v0.12.20
+# github.com/xyproto/mode v0.12.21
 ## explicit; go 1.23.2
 github.com/xyproto/mode
 # github.com/xyproto/vt v1.9.22
